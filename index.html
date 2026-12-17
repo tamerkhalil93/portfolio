@@ -201,7 +201,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B2545'/%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='3' stroke-linecap='round'%3E%3Cellipse cx='16' cy='10' rx='5' ry='6'/%3E%3Cpath d='M16 16V28M9 20h14'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Fonts load without blocking the page: if Google Fonts is slow or unreachable, the site still shows at once in fallback fonts -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Cairo:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Egyptian+Hieroglyphs&family=Cairo:wght@400;600;700&display=swap"></noscript>
 <style>
 :root{--nile:#0B2545;--gold:#D4AF37;--bg:#08203f;--card:rgba(13,42,79,.78);--ink:#f1e8d0;--mut:#d9d3c2;--line:rgba(212,175,55,.28);--glow:rgba(212,175,55,.4);
 --hi:"Noto Sans Egyptian Hieroglyphs","Segoe UI Historic","Segoe UI Symbol",serif;--disp:"Cinzel","Trajan Pro",Georgia,serif;--body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
